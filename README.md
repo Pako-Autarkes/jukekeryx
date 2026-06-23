@@ -3,6 +3,18 @@
 > *A live-hybrid USB that boots anywhere, preserves your work, and outlives NAND.*
 
 ---
+<p align="center">
+  <img src="Jukekeryx-logo.png" alt="Jukekeryx-logo" width="420">
+</p>
+
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge">
+  <img alt="Language" src="https://img.shields.io/badge/Language-Free%20Pascal-blue.svg?style=for-the-badge">
+  <img alt="Platform" src="https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20macOS-lightgrey.svg?style=for-the-badge">
+  <img alt="Status" src="https://img.shields.io/badge/Status-WIP-orange.svg?style=for-the-badge">
+</p>
+
+---
 
 ## What
 
